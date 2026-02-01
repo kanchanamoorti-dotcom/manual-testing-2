@@ -1,0 +1,71 @@
+1 . Explain different levels of Testing with examples
+    1. Unit Testing
+Meaning:
+    Unit testing is done to test individual units or components of the software (like a function or method).
+Who does it: Developer
+Example:
+    Testing a login() function to check whether it correctly validates username and password.
+
+    2. Integration Testing
+Meaning:
+   Integration testing checks whether different modules work together properly after unit testing.
+Who does it: Developer / Tester
+Example:
+   Testing whether the Login module correctly interacts with the Database module to fetch user details.
+
+     3. System Testing
+Meaning:
+   System testing is performed on the complete and fully integrated system to verify it meets requirements.
+Who does it: Tester
+Example:
+   Testing an entire e-commerce application including login, product search, add to cart, payment, and logout.
+
+     4. Acceptance Testing
+Meaning:
+   Acceptance testing ensures the system is ready for delivery and meets the user’s requirements.
+Who does it: Client / End User
+Example:
+  A client testing whether an online banking system allows fund transfer, balance check, and bill payment as expected.
+
+
+2. Explain the difference between functional and non-functional testing
+Functional Testing vs Non-Functional Testing
+   1. Functional Testing
+Meaning:
+   Functional testing checks what the system does. It verifies whether the software functions work according to the given requirements.
+Focus:
+   Features, actions, and behavior of the application.
+Examples:
+   Checking whether the login function works with valid and invalid credentials
+    Verifying Add to Cart and Checkout features in an e-commerce site
+   Testing form validation (mandatory fields, error messages)
+Types:
+   Unit Testing, Integration Testing, System Testing, Acceptance Testing.
+
+2. Non-Functional Testing
+Meaning:
+    Non-functional testing checks how well the system performs. It focuses on performance, usability, reliability, and security.
+Focus:
+   Speed, stability, scalability, and user experience.
+Examples:
+    Checking page load time under heavy traffic (Performance testing)
+    Testing how many users can log in at the same time (Load testing)
+    Verifying data protection and unauthorized access (Security testing)
+     Checking ease of use and UI clarity (Usability testing)
+Types:
+     Performance Testing, Load Testing, Stress Testing, Security Testing, Usability Testing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
